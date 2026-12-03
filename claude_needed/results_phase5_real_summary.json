@@ -1,0 +1,35 @@
+{
+  "dataset": "real_recordings",
+  "whisper_model": "base",
+  "llm_model": "Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+  "clips_evaluated": 6,
+  "whisper_segments": 63,
+  "stage1_vs_oracle_segment_tag_agreement": 0.9672,
+  "stage1_comparable_segments": 61,
+  "modes": {
+    "untagged": {
+      "runs": 6,
+      "valid_json_runs": 0,
+      "user_commitments": 0,
+      "other_commitments": 0,
+      "unattributed_commitments": 0,
+      "mean_llm_ms": 9053.0
+    },
+    "stage1_tagged": {
+      "runs": 6,
+      "valid_json_runs": 1,
+      "user_commitments": 1,
+      "other_commitments": 1,
+      "unattributed_commitments": 1,
+      "mean_llm_ms": 10669.5
+    },
+    "oracle_tagged": {
+      "runs": 6,
+      "valid_json_runs": 3,
+      "user_commitments": 3,
+      "other_commitments": 3,
+      "unattributed_commitments": 3,
+      "mean_llm_ms": 12543.1
+    }
+  }
+}

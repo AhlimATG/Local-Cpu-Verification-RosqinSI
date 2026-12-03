@@ -1,0 +1,7 @@
+dataset,mode,runs,recorded_ok,recorded_json_decode_error,recorded_timeout_120s,post_transcript_valid_json_objects,extracted_exact_tp_user,extracted_exact_fp_user,extracted_exact_fn_user,extracted_exact_tp_other,extracted_exact_fp_other,extracted_exact_fn_other
+real_recordings,untagged,6,0,6,0,3,0,0,3,0,3,3
+real_recordings,stage1_tagged,6,1,5,0,4,0,2,3,0,7,2
+real_recordings,oracle_tagged,6,3,3,0,2,0,0,1,0,1,0
+synthetic_benchmark,untagged,20,0,20,0,19,0,0,0,0,24,0
+synthetic_benchmark,stage1_tagged,20,2,18,0,15,0,0,0,0,9,0
+synthetic_benchmark,oracle_tagged,20,3,16,1,14,0,0,0,0,9,0

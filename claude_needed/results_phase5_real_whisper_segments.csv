@@ -1,0 +1,64 @@
+dataset,clip,condition,seg_idx,start,end,stage1_speaker,oracle_speaker,text
+real_recordings,clip01.wav,overlap,0,0.0,8.0,USER,USER,"So I would get the sugar, the flour and the butter for the cake want to make okay?"
+real_recordings,clip01.wav,overlap,1,8.0,14.0,OTHER,OTHER,Yes and I will mix it together and I will tell you when everything is ready.
+real_recordings,clip01.wav,overlap,2,14.0,19.0,USER,USER,Alright alright so I will get this from you then I will put in the oven myself.
+real_recordings,clip01.wav,overlap,3,19.0,21.0,USER,USER,Do you understand?
+real_recordings,clip01.wav,overlap,4,21.0,22.0,USER,OTHER,Yes.
+real_recordings,clip01.wav,overlap,5,22.0,30.0,USER,USER,It's so like we just need to make a cake that about four people can eat.
+real_recordings,clip01.wav,overlap,6,30.0,31.0,USER,USER,But what do you think?
+real_recordings,clip01.wav,overlap,7,31.0,32.0,OTHER,OTHER,That's a good idea.
+real_recordings,clip01.wav,overlap,8,32.0,33.0,USER,USER,That's good idea.
+real_recordings,clip01.wav,overlap,9,33.0,34.0,USER,USER,Alright alright.
+real_recordings,clip02.wav,overlap,0,0.0,8.6,OTHER,OTHER,"Ok, so I kind of like the Rose Royce car, you know"
+real_recordings,clip02.wav,overlap,1,8.6,10.4,USER,USER,"Really, you like the Rose Royce car?"
+real_recordings,clip02.wav,overlap,2,10.4,11.6,OTHER,OTHER,"Yeah, I really really do"
+real_recordings,clip02.wav,overlap,3,11.6,15.8,OTHER,OTHER,"It's a nice feature, it's kind of a flower car"
+real_recordings,clip02.wav,overlap,4,15.8,17.6,OTHER,OTHER,And I like the door
+real_recordings,clip02.wav,overlap,5,17.6,18.6,USER,OTHER,"Oh wow, wow"
+real_recordings,clip02.wav,overlap,6,18.6,21.6,USER,USER,"So you see me, I actually prefer the Mercedes, you know"
+real_recordings,clip02.wav,overlap,7,21.6,23.2,USER,USER,"I've used the IS class, you know"
+real_recordings,clip02.wav,overlap,8,23.2,26.6,USER,USER,I actually really really like the Mercedes S class
+real_recordings,clip02.wav,overlap,9,26.8,29.8,USER,USER,"Or the Myback, you understand"
+real_recordings,clip02.wav,overlap,10,30.8,33.8,OTHER,OTHER,"Yeah, the Myback is not about, not about"
+real_recordings,clip02.wav,overlap,11,33.8,38.0,OTHER,OTHER,"I'm choice, but I already go for the Porsche"
+real_recordings,clip02.wav,overlap,12,38.0,40.0,OTHER,OTHER,They are the newest model
+real_recordings,clip02.wav,overlap,13,40.0,43.0,OTHER,OTHER,It's kind of like the design and everything
+real_recordings,clip02.wav,overlap,14,43.0,44.8,USER,USER,"Oh yeah, that kind of understand"
+real_recordings,clip02.wav,overlap,15,44.8,46.8,USER,USER,"You know, the Porsche is actually sick, you know"
+real_recordings,clip02.wav,overlap,16,46.8,48.4,USER,USER,We should look at it
+real_recordings,clip02.wav,overlap,17,48.4,51.4,USER,USER,So I think I will be going to the dealership on Monday
+real_recordings,clip02.wav,overlap,18,51.4,53.4,USER,USER,"You know, so let me know"
+real_recordings,clip02.wav,overlap,19,53.4,55.6,USER,USER,Whatever you decide on
+real_recordings,clip02.wav,overlap,20,55.6,56.6,USER,USER,The car you want to get
+real_recordings,clip02.wav,overlap,21,56.6,58.6,USER,USER,So just let me know by Sunday
+real_recordings,clip02.wav,overlap,22,58.6,61.0,OTHER,OTHER,Are already up to Rose Royce
+real_recordings,clip02.wav,overlap,23,61.0,64.2,OTHER,OTHER,I plan on getting a new Porsche by Monday also
+real_recordings,clip03.wav,overlap,0,0.0,13.0,OTHER,OTHER,So today we had a customer who bought 3 LG TVs. Our very original start is initials and the invoice. I'm going to forward it to you so you can complete these updates.
+real_recordings,clip03.wav,overlap,1,13.0,18.0,USER,USER,No problem. At least we made nice sales today. 3 TV is not bad.
+real_recordings,clip03.wav,overlap,2,18.0,27.0,USER,USER,So when you send me the invoice I would put it in the database and send it over to our manager.
+real_recordings,clip03.wav,overlap,3,27.0,33.0,USER,USER,"So is there any other thing you have to say? No, not really. That will be all."
+real_recordings,clip04.wav,overlap,0,0.0,25.02,OTHER,OTHER,"Aash, hasat panne Saab mw sunaisi' michi'an le"
+real_recordings,clip05.wav,overlap,0,0.0,6.0,USER,USER,What study group are you joining for this upcoming exam?
+real_recordings,clip05.wav,overlap,1,6.0,11.0,OTHER,OTHER,I'm just going to join John's group. I kind of like how they work together.
+real_recordings,clip05.wav,overlap,2,11.0,16.0,USER,USER,"Really, why would you join John's group? I actually prefer a manual group."
+real_recordings,clip05.wav,overlap,3,16.0,25.0,USER,USER,I think it is a really unique style of explaining the concept and all that.
+real_recordings,clip05.wav,overlap,4,25.0,32.0,USER,USER,"It's actually really more understandable coming from a manual that John, so why do you like John?"
+real_recordings,clip05.wav,overlap,5,32.0,40.0,OTHER,OTHER,"I don't like him because it's a time to explain, you know, for it to get them better."
+real_recordings,clip05.wav,overlap,6,40.0,47.0,USER,USER,"Well, actually I will be going to a manual's lessons, a study group on Tuesday."
+real_recordings,clip05.wav,overlap,7,47.0,50.0,USER,USER,You won't really be going to John's?
+real_recordings,clip05.wav,overlap,8,50.0,52.0,OTHER,OTHER,First and on when is the morning?
+real_recordings,clip05.wav,overlap,9,52.0,57.0,USER,USER,"All right, all right. Let's see, let's see, no problem."
+real_recordings,clip06.wav,overlap,0,0.0,1.14,USER,USER,WAR
+real_recordings,clip06.wav,overlap,1,1.14,2.58,USER,USER,S datan?
+real_recordings,clip06.wav,overlap,2,20.94,22.36,OTHER,OTHER,Yago?
+real_recordings,clip06.wav,overlap,3,23.04,24.8,OTHER,OTHER,I gave a try
+real_recordings,clip06.wav,overlap,4,24.8,26.9,OTHER,OTHER,"Ok then, in Indira much involved initement."
+real_recordings,clip06.wav,overlap,5,27.46,29.08,USER,USER,"Me too, my chances were born and I went in."
+real_recordings,clip06.wav,overlap,6,29.08,30.44,USER,USER,And people started succumbing to it.
+real_recordings,clip06.wav,overlap,7,30.5,34.34,USER,USER,I tried to be a local company private jet jet hotel entrepreneur.
+real_recordings,clip06.wav,overlap,8,34.42,36.14,USER,USER,But I didn't want to jump while doing it.
+real_recordings,clip06.wav,overlap,9,36.14,39.28,USER,USER,Or to reach Lフ or kind of do it.
+real_recordings,clip06.wav,overlap,10,39.28,41.46,USER,USER,Then was this private jet crash?
+real_recordings,clip06.wav,overlap,11,41.76,46.76,USER,USER,"Yes, in August I hope my job was going anyway."
+real_recordings,clip06.wav,overlap,12,47.08,49.36,USER,UNKNOWN,So what do you think about this?
+real_recordings,clip06.wav,overlap,13,49.44,52.4,USER,UNKNOWN,You and I have a lot of skills.

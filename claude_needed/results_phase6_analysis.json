@@ -1,0 +1,136 @@
+{
+  "datasets": {
+    "real_recordings": {
+      "clips_evaluated": 6,
+      "whisper_segments": 63,
+      "stage1_vs_oracle_segment_tag_agreement": 0.9672,
+      "by_mode": {
+        "untagged": {
+          "runs": 6,
+          "ok": 0,
+          "ok_rate": 0.0,
+          "json_decode_error": 6,
+          "timeout_120s": 0,
+          "mean_llm_ms": 9053.0,
+          "exact_tp_user": 0,
+          "exact_fp_user": 0,
+          "exact_fn_user": 0,
+          "exact_tp_other": 0,
+          "exact_fp_other": 0,
+          "exact_fn_other": 0
+        },
+        "stage1_tagged": {
+          "runs": 6,
+          "ok": 1,
+          "ok_rate": 0.1667,
+          "json_decode_error": 5,
+          "timeout_120s": 0,
+          "mean_llm_ms": 10669.5,
+          "exact_tp_user": 0,
+          "exact_fp_user": 1,
+          "exact_fn_user": 1,
+          "exact_tp_other": 0,
+          "exact_fp_other": 1,
+          "exact_fn_other": 1
+        },
+        "oracle_tagged": {
+          "runs": 6,
+          "ok": 3,
+          "ok_rate": 0.5,
+          "json_decode_error": 3,
+          "timeout_120s": 0,
+          "mean_llm_ms": 12543.1,
+          "exact_tp_user": 0,
+          "exact_fp_user": 3,
+          "exact_fn_user": 3,
+          "exact_tp_other": 0,
+          "exact_fp_other": 3,
+          "exact_fn_other": 3
+        }
+      },
+      "by_condition": {
+        "overlap": {
+          "runs": 18,
+          "ok": 4,
+          "json_decode_error": 14,
+          "timeout_120s": 0
+        }
+      }
+    },
+    "synthetic_benchmark": {
+      "clips_evaluated": 20,
+      "whisper_segments": 72,
+      "stage1_vs_oracle_segment_tag_agreement": 0.9014,
+      "by_mode": {
+        "untagged": {
+          "runs": 20,
+          "ok": 0,
+          "ok_rate": 0.0,
+          "json_decode_error": 20,
+          "timeout_120s": 0,
+          "mean_llm_ms": 7559.2,
+          "exact_tp_user": 0,
+          "exact_fp_user": 0,
+          "exact_fn_user": 0,
+          "exact_tp_other": 0,
+          "exact_fp_other": 0,
+          "exact_fn_other": 0
+        },
+        "stage1_tagged": {
+          "runs": 20,
+          "ok": 2,
+          "ok_rate": 0.1,
+          "json_decode_error": 18,
+          "timeout_120s": 0,
+          "mean_llm_ms": 7385.7,
+          "exact_tp_user": 0,
+          "exact_fp_user": 2,
+          "exact_fn_user": 0,
+          "exact_tp_other": 0,
+          "exact_fp_other": 2,
+          "exact_fn_other": 0
+        },
+        "oracle_tagged": {
+          "runs": 20,
+          "ok": 3,
+          "ok_rate": 0.15,
+          "json_decode_error": 16,
+          "timeout_120s": 1,
+          "mean_llm_ms": 116896.6,
+          "exact_tp_user": 0,
+          "exact_fp_user": 3,
+          "exact_fn_user": 0,
+          "exact_tp_other": 0,
+          "exact_fp_other": 3,
+          "exact_fn_other": 0
+        }
+      },
+      "by_condition": {
+        "clean": {
+          "runs": 15,
+          "ok": 0,
+          "json_decode_error": 15,
+          "timeout_120s": 0
+        },
+        "interrupt": {
+          "runs": 15,
+          "ok": 0,
+          "json_decode_error": 14,
+          "timeout_120s": 1
+        },
+        "noise": {
+          "runs": 15,
+          "ok": 4,
+          "json_decode_error": 11,
+          "timeout_120s": 0
+        },
+        "overlap": {
+          "runs": 15,
+          "ok": 1,
+          "json_decode_error": 14,
+          "timeout_120s": 0
+        }
+      }
+    }
+  }
+}

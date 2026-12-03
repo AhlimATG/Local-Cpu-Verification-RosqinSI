@@ -1,0 +1,32 @@
+{
+  "stage1_summaries": [
+    "results/summary.csv",
+    "results_ablation_gain_1.0/summary.csv",
+    "results_ablation_snr_0db/summary.csv",
+    "results_ablation_win_1.0s/summary.csv",
+    "results_ablation_win_2.5s/summary.csv",
+    "results_real_baseline/summary.csv"
+  ],
+  "phase5_attribution_csvs": [
+    "results_phase5_real/attribution_results.csv",
+    "results_phase5_synth/attribution_results.csv"
+  ],
+  "phase5_summary_jsons": [
+    "results_phase5_real/summary.json",
+    "results_phase5_synth/summary.json"
+  ],
+  "phase5_segments_csvs": [
+    "results_phase5_real/whisper_segments.csv",
+    "results_phase5_synth/whisper_segments.csv"
+  ],
+  "phase6_analysis_jsons": [
+    "results_phase6_analysis.json"
+  ],
+  "phase6_audit_jsons": [
+    "results_phase6_extracted_audit.json"
+  ],
+  "phase6_table_csvs": [
+    "phase6_extracted_summary.csv",
+    "phase6_summary_table.csv"
+  ]
+}

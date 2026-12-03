@@ -1,0 +1,35 @@
+{
+  "dataset": "synthetic_benchmark",
+  "whisper_model": "base",
+  "llm_model": "Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+  "clips_evaluated": 20,
+  "whisper_segments": 72,
+  "stage1_vs_oracle_segment_tag_agreement": 0.9014,
+  "stage1_comparable_segments": 71,
+  "modes": {
+    "untagged": {
+      "runs": 20,
+      "valid_json_runs": 0,
+      "user_commitments": 0,
+      "other_commitments": 0,
+      "unattributed_commitments": 0,
+      "mean_llm_ms": 7559.2
+    },
+    "stage1_tagged": {
+      "runs": 20,
+      "valid_json_runs": 2,
+      "user_commitments": 2,
+      "other_commitments": 2,
+      "unattributed_commitments": 2,
+      "mean_llm_ms": 7385.7
+    },
+    "oracle_tagged": {
+      "runs": 20,
+      "valid_json_runs": 3,
+      "user_commitments": 3,
+      "other_commitments": 3,
+      "unattributed_commitments": 3,
+      "mean_llm_ms": 116896.6
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "real_recordings": [
+    {
+      "clip": "clip01.wav",
+      "mode": "oracle_tagged",
+      "post_parsed": null
+    },
+    {
+      "clip": "clip03.wav",
+      "mode": "stage1_tagged",
+      "post_parsed": null
+    },
+    {
+      "clip": "clip03.wav",
+      "mode": "oracle_tagged",
+      "post_parsed": null
+    },
+    {
+      "clip": "clip06.wav",
+      "mode": "oracle_tagged",
+      "post_parsed": null
+    }
+  ],
+  "synthetic_benchmark": [
+    {
+      "clip": "synth_10.wav",
+      "mode": "oracle_tagged",
+      "post_parsed": null
+    },
+    {
+      "clip": "synth_12.wav",
+      "mode": "stage1_tagged",
+      "post_parsed": null
+    },
+    {
+      "clip": "synth_12.wav",
+      "mode": "oracle_tagged",
+      "post_parsed": null
+    },
+    {
+      "clip": "synth_13.wav",
+      "mode": "stage1_tagged",
+      "post_parsed": null
+    },
+    {
+      "clip": "synth_13.wav",
+      "mode": "oracle_tagged",
+      "post_parsed": null
+    }
+  ]
+}

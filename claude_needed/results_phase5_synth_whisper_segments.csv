@@ -1,0 +1,73 @@
+dataset,clip,condition,seg_idx,start,end,stage1_speaker,oracle_speaker,text
+synthetic_benchmark,synth_01.wav,clean,0,0.0,8.38,OTHER,OTHER,currently walking on a recital so today we add the customer or how
+synthetic_benchmark,synth_01.wav,clean,1,8.38,14.24,OTHER,OTHER,accurately compact customer who bought three LG TVs are very easy to be
+synthetic_benchmark,synth_01.wav,clean,2,14.24,21.24,USER,USER,ladled out in thick peppered flour we are currently walking
+synthetic_benchmark,synth_02.wav,clean,0,0.0,8.0,OTHER,OTHER,on how compacts modulant lucid indifference reigned in his soul is an attribute
+synthetic_benchmark,synth_02.wav,clean,1,8.0,15.0,OTHER,OTHER,commitment by a user at mutton pieces to be ladled out in thick peppered.
+synthetic_benchmark,synth_02.wav,clean,2,15.0,19.0,USER,USER,He is a researcher at Rosekin's system.
+synthetic_benchmark,synth_03.wav,clean,0,0.0,3.16,OTHER,OTHER,"All the yellow lamps would light up here and there,"
+synthetic_benchmark,synth_03.wav,clean,1,3.16,6.84,OTHER,OTHER,"stuff it into you, his belly counseled him."
+synthetic_benchmark,synth_03.wav,clean,2,6.84,10.24,USER,USER,"Tributes, commitments by user,"
+synthetic_benchmark,synth_03.wav,clean,3,10.24,16.88,USER,USER,we are currently working on...
+synthetic_benchmark,synth_04.wav,clean,0,0.0,4.0,OTHER,OTHER,"Gold lucid indifference reigned in his soul,"
+synthetic_benchmark,synth_04.wav,clean,1,4.0,8.0,USER,USER,"apparently walking on a reciting,"
+synthetic_benchmark,synth_04.wav,clean,2,8.0,11.0,OTHER,OTHER,"and to spread abroad its widening tale,"
+synthetic_benchmark,synth_04.wav,clean,3,11.0,14.0,OTHER,OTHER,"for the squalid quarter of the brothels,"
+synthetic_benchmark,synth_04.wav,clean,4,14.0,19.0,USER,USER,it's meant by a user in accurately compact models kind.
+synthetic_benchmark,synth_05.wav,clean,0,0.0,4.0,OTHER,OTHER,"Stuffed into you, his belly counseled him."
+synthetic_benchmark,synth_05.wav,clean,1,4.0,8.0,OTHER,OTHER,"Came nearer and he recalled the words, the words"
+synthetic_benchmark,synth_05.wav,clean,2,8.0,11.0,USER,USER,or how accurately compact
+synthetic_benchmark,synth_05.wav,clean,3,11.0,14.0,USER,USER,tributes commitments by a user
+synthetic_benchmark,synth_05.wav,clean,4,14.0,17.0,USER,USER,completely compact models can
+synthetic_benchmark,synth_05.wav,clean,5,17.0,20.0,OTHER,OTHER,the shell is fragment upon the moon
+synthetic_benchmark,synth_06.wav,overlap,0,0.0,5.72,OTHER,OTHER,"But then, fresh Nelly is waiting on you, a multi-speaker."
+synthetic_benchmark,synth_06.wav,overlap,1,5.72,12.64,OTHER,OTHER,"Nightfall, the yellow lamps would lighten, where on another equation began to unfold itself"
+synthetic_benchmark,synth_06.wav,overlap,2,12.64,16.32,USER,OTHER,slowly and to spread the working on.
+synthetic_benchmark,synth_06.wav,overlap,3,16.32,18.88,OTHER,OTHER,"Hello, Bertie, any good in your minds?"
+synthetic_benchmark,synth_06.wav,overlap,4,18.88,19.88,USER,USER,Bashir Alin?
+synthetic_benchmark,synth_07.wav,overlap,0,0.0,8.02,USER,USER,"We are currently working in a different range, commitments by a user, you for dinner,"
+synthetic_benchmark,synth_07.wav,overlap,1,8.02,15.26,USER,OTHER,"turnips and stuff it into you, his belly counseled him on a research, Bashir Alim,"
+synthetic_benchmark,synth_07.wav,overlap,2,15.26,17.52,USER,USER,and I'm a researcher at Rosalina.
+synthetic_benchmark,synth_08.wav,overlap,0,0.0,7.08,USER,USER,systemic intelligence and carrots and brews on a research on how do you
+synthetic_benchmark,synth_08.wav,overlap,1,7.08,13.76,USER,USER,restart these initials can recognize a natural or how accurately compact
+synthetic_benchmark,synth_08.wav,overlap,2,13.76,18.2,OTHER,OTHER,model after early nightfall the yellow line recognize
+synthetic_benchmark,synth_09.wav,overlap,0,0.0,9.0,USER,OTHER,One fold itself slowly. Commitment by user. Can correctly or how old lose it in different.
+synthetic_benchmark,synth_09.wav,overlap,1,9.0,14.0,OTHER,USER,Alim and my researcher are waiting on you. Good night.
+synthetic_benchmark,synth_09.wav,overlap,2,15.0,18.0,OTHER,OTHER,We add the cost of my robot 3LGTV.
+synthetic_benchmark,synth_10.wav,overlap,0,0.0,9.92,OTHER,USER,"He called the words, shnelly is waiting on you, good night husband."
+synthetic_benchmark,synth_10.wav,overlap,1,9.92,13.8,USER,OTHER,"He hoped there would be stew for dinner, and all thy speed."
+synthetic_benchmark,synth_10.wav,overlap,2,13.8,17.28,OTHER,OTHER,"Stuff it into you, his belly counseled him."
+synthetic_benchmark,synth_10.wav,overlap,3,17.28,20.0,OTHER,USER,Recognize a natural pale for we...
+synthetic_benchmark,synth_11.wav,noise,0,0.0,10.68,USER,USER,We are currently walking on nice and attribute commitments by user intelligence.
+synthetic_benchmark,synth_11.wav,noise,1,10.68,15.88,OTHER,OTHER,We are currently walking during companionless pales.
+synthetic_benchmark,synth_11.wav,noise,2,15.88,18.92,OTHER,OTHER,"Number 10, Fresh Nelly is waiting on you."
+synthetic_benchmark,synth_12.wav,noise,0,0.0,6.0,OTHER,OTHER,"Number 10, Fresh Nelly, the words of Shelley's fragment upon the moon."
+synthetic_benchmark,synth_12.wav,noise,1,6.0,9.0,USER,USER,Be walking on the airy side.
+synthetic_benchmark,synth_12.wav,noise,2,9.0,12.0,OTHER,OTHER,A very rigid start is initials.
+synthetic_benchmark,synth_12.wav,noise,3,12.0,16.0,OTHER,OTHER,"The words of Shelley's fragment upon the moon, wandering,"
+synthetic_benchmark,synth_12.wav,noise,4,16.0,19.0,USER,USER,commitment by user.
+synthetic_benchmark,synth_13.wav,noise,0,0.0,4.6,OTHER,OTHER,The words of Shelley's fragment are on the knee of the wanderer in the path.
+synthetic_benchmark,synth_13.wav,noise,1,4.6,9.52,OTHER,OTHER,"Light up here and there, the squalid quarter of the broth, Dick came nearer and he recalled"
+synthetic_benchmark,synth_13.wav,noise,2,9.52,11.96,OTHER,OTHER,the words.
+synthetic_benchmark,synth_13.wav,noise,3,11.96,17.6,OTHER,OTHER,"After early nightfall, the yellow lamps would light up, a cold lucid indifference rained"
+synthetic_benchmark,synth_13.wav,noise,4,17.6,24.6,UNKNOWN,OTHER,in his soul.
+synthetic_benchmark,synth_14.wav,noise,0,0.0,6.84,OTHER,OTHER,"We lose it in difference, we reign in the soul in systemic intelligence."
+synthetic_benchmark,synth_14.wav,noise,1,6.84,19.8,USER,USER,"We are currently retributes commitment by a user on your research, on how to cope."
+synthetic_benchmark,synth_15.wav,noise,0,0.0,17.0,USER,USER,"The equation began to unfold itself slowly, a cold lucid indifference raided in the multi-speakar and compact models can have sporeskin systemic intelligence."
+synthetic_benchmark,synth_16.wav,interrupt,0,0.0,22.18,OTHER,OTHER,"Komm, mit's dicht, bei E-U-A in E-I,"
+synthetic_benchmark,synth_17.wav,interrupt,0,0.0,8.68,USER,USER,cold cognizonat difference in multi-speaker environment those can recognize
+synthetic_benchmark,synth_17.wav,interrupt,1,8.68,14.52,USER,USER,and at the squallet corner of the broth how accurately compact models can
+synthetic_benchmark,synth_17.wav,interrupt,2,14.52,21.52,USER,USER,be used by a user in a multi-speaker.
+synthetic_benchmark,synth_18.wav,interrupt,0,0.0,10.72,USER,USER,a research on how compact model research is on how TV is on a very
+synthetic_benchmark,synth_18.wav,interrupt,1,10.72,19.68,USER,USER,really start easily on a research can't recognize and attributes
+synthetic_benchmark,synth_19.wav,interrupt,0,0.0,2.0,OTHER,OTHER,into you.
+synthetic_benchmark,synth_19.wav,interrupt,1,2.0,4.0,USER,USER,That's what your mind.
+synthetic_benchmark,synth_19.wav,interrupt,2,4.0,7.0,USER,USER,There is such on how
+synthetic_benchmark,synth_19.wav,interrupt,3,7.0,11.0,USER,USER,intelligence is in his belly.
+synthetic_benchmark,synth_19.wav,interrupt,4,11.0,14.0,USER,USER,He multi-specified light
+synthetic_benchmark,synth_19.wav,interrupt,5,14.0,18.0,OTHER,OTHER,to tell us things that
+synthetic_benchmark,synth_19.wav,interrupt,6,18.0,20.0,OTHER,OTHER,upon the page were on another
+synthetic_benchmark,synth_20.wav,interrupt,0,0.0,9.0,USER,USER,"can correctly deal, can correctly alter speak our environment."
+synthetic_benchmark,synth_20.wav,interrupt,1,9.0,12.0,OTHER,OTHER,Difference reigned in his soul.
+synthetic_benchmark,synth_20.wav,interrupt,2,12.0,17.0,USER,USER,Committed in different on a research.
+synthetic_benchmark,synth_20.wav,interrupt,3,17.0,20.0,USER,USER,It research on how.

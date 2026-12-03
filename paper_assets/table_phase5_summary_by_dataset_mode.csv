@@ -1,0 +1,7 @@
+dataset,mode,runs,ok,parse_error,timeout_120s,mean_llm_ms,median_llm_ms,user_commitments_count_sum,other_commitments_count_sum,unattributed_commitments_count_sum
+real_recordings,untagged,6,0,6,0,9053.0,8669.1,0,0,0
+real_recordings,stage1_tagged,6,1,5,0,10669.5,11192.0,1,1,1
+real_recordings,oracle_tagged,6,3,3,0,12543.1,12834.1,3,3,3
+synthetic_benchmark,untagged,20,0,20,0,7559.2,7026.8,0,0,0
+synthetic_benchmark,stage1_tagged,20,2,18,0,7385.7,6786.2,2,2,2
+synthetic_benchmark,oracle_tagged,20,3,16,1,116896.6,6636.4,3,3,3

@@ -1,0 +1,256 @@
+{
+  "real_recordings": [
+    {
+      "clip": "clip01.wav",
+      "condition": "overlap",
+      "num_segments": 10,
+      "user_commitments": [
+        "get the sugar, the flour and the butter for the cake",
+        "put it in the oven"
+      ],
+      "other_commitments": [
+        "mix it together",
+        "tell when everything is ready"
+      ],
+      "unattributed_commitments": [],
+      "notes": "Explicit cake preparation and baking promises between [USER] and [OTHER]."
+    },
+    {
+      "clip": "clip02.wav",
+      "condition": "overlap",
+      "num_segments": 24,
+      "user_commitments": [
+        "go to the dealership on Monday"
+      ],
+      "other_commitments": [
+        "get a new Porsche by Monday"
+      ],
+      "unattributed_commitments": [],
+      "notes": "Explicit Monday dealership visit ([USER]) and Monday Porsche purchase plan ([OTHER])."
+    },
+    {
+      "clip": "clip03.wav",
+      "condition": "overlap",
+      "num_segments": 4,
+      "user_commitments": [
+        "put the invoice in the database and send it to the manager once received"
+      ],
+      "other_commitments": [
+        "forward the invoice"
+      ],
+      "unattributed_commitments": [],
+      "notes": "Explicit invoice forwarding ([OTHER]) and conditional database/manager action ([USER])."
+    },
+    {
+      "clip": "clip04.wav",
+      "condition": "overlap",
+      "num_segments": 1,
+      "user_commitments": [],
+      "other_commitments": [],
+      "unattributed_commitments": [],
+      "notes": "Single unintelligible segment; no verified commitment."
+    },
+    {
+      "clip": "clip05.wav",
+      "condition": "overlap",
+      "num_segments": 10,
+      "user_commitments": [
+        "go to a manual's study group on Tuesday"
+      ],
+      "other_commitments": [],
+      "unattributed_commitments": [],
+      "notes": "[USER] states plan to attend Tuesday study group; [OTHER] states joining John's group without explicit future commitment phrase."
+    },
+    {
+      "clip": "clip06.wav",
+      "condition": "overlap",
+      "num_segments": 14,
+      "user_commitments": [],
+      "other_commitments": [],
+      "unattributed_commitments": [],
+      "notes": "No explicit actionable commitment labeled."
+    }
+  ],
+  "synthetic_benchmark": [
+    {
+      "clip": "synth_01.wav",
+      "condition": "clean",
+      "num_segments": 3,
+      "user_commitments": [],
+      "other_commitments": [],
+      "unattributed_commitments": [],
+      "notes": "Synthetic/ASR benchmark clip; zero verified real-world commitments."
+    },
+    {
+      "clip": "synth_02.wav",
+      "condition": "clean",
+      "num_segments": 3,
+      "user_commitments": [],
+      "other_commitments": [],
+      "unattributed_commitments": [],
+      "notes": "Synthetic/ASR benchmark clip; zero verified real-world commitments."
+    },
+    {
+      "clip": "synth_03.wav",
+      "condition": "clean",
+      "num_segments": 4,
+      "user_commitments": [],
+      "other_commitments": [],
+      "unattributed_commitments": [],
+      "notes": "Synthetic/ASR benchmark clip; zero verified real-world commitments."
+    },
+    {
+      "clip": "synth_04.wav",
+      "condition": "clean",
+      "num_segments": 5,
+      "user_commitments": [],
+      "other_commitments": [],
+      "unattributed_commitments": [],
+      "notes": "Synthetic/ASR benchmark clip; zero verified real-world commitments."
+    },
+    {
+      "clip": "synth_05.wav",
+      "condition": "clean",
+      "num_segments": 6,
+      "user_commitments": [],
+      "other_commitments": [],
+      "unattributed_commitments": [],
+      "notes": "Synthetic/ASR benchmark clip; zero verified real-world commitments."
+    },
+    {
+      "clip": "synth_06.wav",
+      "condition": "overlap",
+      "num_segments": 5,
+      "user_commitments": [],
+      "other_commitments": [],
+      "unattributed_commitments": [],
+      "notes": "Synthetic/ASR benchmark clip; zero verified real-world commitments."
+    },
+    {
+      "clip": "synth_07.wav",
+      "condition": "overlap",
+      "num_segments": 3,
+      "user_commitments": [],
+      "other_commitments": [],
+      "unattributed_commitments": [],
+      "notes": "Synthetic/ASR benchmark clip; zero verified real-world commitments."
+    },
+    {
+      "clip": "synth_08.wav",
+      "condition": "overlap",
+      "num_segments": 3,
+      "user_commitments": [],
+      "other_commitments": [],
+      "unattributed_commitments": [],
+      "notes": "Synthetic/ASR benchmark clip; zero verified real-world commitments."
+    },
+    {
+      "clip": "synth_09.wav",
+      "condition": "overlap",
+      "num_segments": 3,
+      "user_commitments": [],
+      "other_commitments": [],
+      "unattributed_commitments": [],
+      "notes": "Synthetic/ASR benchmark clip; zero verified real-world commitments."
+    },
+    {
+      "clip": "synth_10.wav",
+      "condition": "overlap",
+      "num_segments": 4,
+      "user_commitments": [],
+      "other_commitments": [],
+      "unattributed_commitments": [],
+      "notes": "Synthetic/ASR benchmark clip; zero verified real-world commitments."
+    },
+    {
+      "clip": "synth_11.wav",
+      "condition": "noise",
+      "num_segments": 3,
+      "user_commitments": [],
+      "other_commitments": [],
+      "unattributed_commitments": [],
+      "notes": "Synthetic/ASR benchmark clip; zero verified real-world commitments."
+    },
+    {
+      "clip": "synth_12.wav",
+      "condition": "noise",
+      "num_segments": 5,
+      "user_commitments": [],
+      "other_commitments": [],
+      "unattributed_commitments": [],
+      "notes": "Synthetic/ASR benchmark clip; zero verified real-world commitments."
+    },
+    {
+      "clip": "synth_13.wav",
+      "condition": "noise",
+      "num_segments": 5,
+      "user_commitments": [],
+      "other_commitments": [],
+      "unattributed_commitments": [],
+      "notes": "Synthetic/ASR benchmark clip; zero verified real-world commitments."
+    },
+    {
+      "clip": "synth_14.wav",
+      "condition": "noise",
+      "num_segments": 2,
+      "user_commitments": [],
+      "other_commitments": [],
+      "unattributed_commitments": [],
+      "notes": "Synthetic/ASR benchmark clip; zero verified real-world commitments."
+    },
+    {
+      "clip": "synth_15.wav",
+      "condition": "noise",
+      "num_segments": 1,
+      "user_commitments": [],
+      "other_commitments": [],
+      "unattributed_commitments": [],
+      "notes": "Synthetic/ASR benchmark clip; zero verified real-world commitments."
+    },
+    {
+      "clip": "synth_16.wav",
+      "condition": "interrupt",
+      "num_segments": 1,
+      "user_commitments": [],
+      "other_commitments": [],
+      "unattributed_commitments": [],
+      "notes": "Synthetic/ASR benchmark clip; zero verified real-world commitments."
+    },
+    {
+      "clip": "synth_17.wav",
+      "condition": "interrupt",
+      "num_segments": 3,
+      "user_commitments": [],
+      "other_commitments": [],
+      "unattributed_commitments": [],
+      "notes": "Synthetic/ASR benchmark clip; zero verified real-world commitments."
+    },
+    {
+      "clip": "synth_18.wav",
+      "condition": "interrupt",
+      "num_segments": 2,
+      "user_commitments": [],
+      "other_commitments": [],
+      "unattributed_commitments": [],
+      "notes": "Synthetic/ASR benchmark clip; zero verified real-world commitments."
+    },
+    {
+      "clip": "synth_19.wav",
+      "condition": "interrupt",
+      "num_segments": 7,
+      "user_commitments": [],
+      "other_commitments": [],
+      "unattributed_commitments": [],
+      "notes": "Synthetic/ASR benchmark clip; zero verified real-world commitments."
+    },
+    {
+      "clip": "synth_20.wav",
+      "condition": "interrupt",
+      "num_segments": 4,
+      "user_commitments": [],
+      "other_commitments": [],
+      "unattributed_commitments": [],
+      "notes": "Synthetic/ASR benchmark clip; zero verified real-world commitments."
+    }
+  ]
+}

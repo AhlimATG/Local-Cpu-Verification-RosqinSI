@@ -1,0 +1,86 @@
+{
+  "datasets": {
+    "real_recordings": {
+      "untagged": {
+        "runs": 6,
+        "recorded_ok": 0,
+        "recorded_json_decode_error": 6,
+        "recorded_timeout_120s": 0,
+        "post_transcript_valid_json_objects": 3,
+        "extracted_exact_tp_user": 0,
+        "extracted_exact_fp_user": 0,
+        "extracted_exact_fn_user": 3,
+        "extracted_exact_tp_other": 0,
+        "extracted_exact_fp_other": 3,
+        "extracted_exact_fn_other": 3
+      },
+      "stage1_tagged": {
+        "runs": 6,
+        "recorded_ok": 1,
+        "recorded_json_decode_error": 5,
+        "recorded_timeout_120s": 0,
+        "post_transcript_valid_json_objects": 4,
+        "extracted_exact_tp_user": 0,
+        "extracted_exact_fp_user": 2,
+        "extracted_exact_fn_user": 3,
+        "extracted_exact_tp_other": 0,
+        "extracted_exact_fp_other": 7,
+        "extracted_exact_fn_other": 2
+      },
+      "oracle_tagged": {
+        "runs": 6,
+        "recorded_ok": 3,
+        "recorded_json_decode_error": 3,
+        "recorded_timeout_120s": 0,
+        "post_transcript_valid_json_objects": 2,
+        "extracted_exact_tp_user": 0,
+        "extracted_exact_fp_user": 0,
+        "extracted_exact_fn_user": 1,
+        "extracted_exact_tp_other": 0,
+        "extracted_exact_fp_other": 1,
+        "extracted_exact_fn_other": 0
+      }
+    },
+    "synthetic_benchmark": {
+      "untagged": {
+        "runs": 20,
+        "recorded_ok": 0,
+        "recorded_json_decode_error": 20,
+        "recorded_timeout_120s": 0,
+        "post_transcript_valid_json_objects": 19,
+        "extracted_exact_tp_user": 0,
+        "extracted_exact_fp_user": 0,
+        "extracted_exact_fn_user": 0,
+        "extracted_exact_tp_other": 0,
+        "extracted_exact_fp_other": 24,
+        "extracted_exact_fn_other": 0
+      },
+      "stage1_tagged": {
+        "runs": 20,
+        "recorded_ok": 2,
+        "recorded_json_decode_error": 18,
+        "recorded_timeout_120s": 0,
+        "post_transcript_valid_json_objects": 15,
+        "extracted_exact_tp_user": 0,
+        "extracted_exact_fp_user": 0,
+        "extracted_exact_fn_user": 0,
+        "extracted_exact_tp_other": 0,
+        "extracted_exact_fp_other": 9,
+        "extracted_exact_fn_other": 0
+      },
+      "oracle_tagged": {
+        "runs": 20,
+        "recorded_ok": 3,
+        "recorded_json_decode_error": 16,
+        "recorded_timeout_120s": 1,
+        "post_transcript_valid_json_objects": 14,
+        "extracted_exact_tp_user": 0,
+        "extracted_exact_fp_user": 0,
+        "extracted_exact_fn_user": 0,
+        "extracted_exact_tp_other": 0,
+        "extracted_exact_fp_other": 9,
+        "extracted_exact_fn_other": 0
+      }
+    }
+  }
+}
